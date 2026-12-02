@@ -1,4 +1,4 @@
-# SmartHome-FusedDialogue - Hệ thống Hội thoại Thông minh Đa lượt (Unified TOD + ODD)
+# SmartHome-FusedDialogue - Hệ thống Hội thoại lai Thông minh Đa lượt (Unified TOD + ODD)
 
 Hệ thống hội thoại thông minh đa lượt hợp nhất **Task-Oriented Dialogue (TOD)** và **Open-Domain Dialogue (ODD)** phục vụ ứng dụng **Nhà thông minh (Smart Home)**, được nghiên cứu và đánh giá thực nghiệm trên hai bộ dữ liệu chuẩn quốc tế (**FusedChat**, **SalesBot**) cùng tập thích ứng miền tiếng Việt (**SmartHome-FusedVN**).
 
