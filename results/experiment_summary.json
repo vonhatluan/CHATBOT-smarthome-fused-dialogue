@@ -1,0 +1,343 @@
+{
+  "dataset_stats": {
+    "dataset_name": "SmartHome-FusedVN",
+    "total_sessions": 420,
+    "total_user_turns": 1519,
+    "total_dialogue_utterances": 3038,
+    "avg_turns_per_session": 3.62,
+    "splits": {
+      "train": 294,
+      "val": 64,
+      "test": 62
+    },
+    "fusion_type_distribution": {
+      "odd_append": 59,
+      "odd_prepend": 101,
+      "proactive_pivot": 84,
+      "pure_tod": 59,
+      "pure_odd": 50,
+      "interleaved": 67
+    },
+    "mode_distribution": {
+      "TOD": 494,
+      "TRANSITION": 378,
+      "ODD": 647
+    },
+    "intent_distribution": {
+      "turn_on": 265,
+      "chitchat_post_task": 59,
+      "chitchat_closing": 59,
+      "chitchat_comfort": 101,
+      "chitchat_followup": 101,
+      "set_value": 242,
+      "chitchat_implicit_need": 84,
+      "activate_scene": 76,
+      "query_status": 151,
+      "turn_off": 79,
+      "chitchat_gratitude": 38,
+      "chitchat_hard_negative": 130,
+      "chitchat_greeting": 67,
+      "chitchat_energy_advice": 67
+    },
+    "coreference_turns": 487
+  },
+  "val_sessions": 64,
+  "mode_classification": {
+    "models": [
+      {
+        "model": "Rule-Based Heuristic",
+        "accuracy": 70.27,
+        "macro_f1": 70.13,
+        "weighted_f1": 70.32,
+        "latency_ms_per_turn": 0.004,
+        "confusion_matrix": [
+          [
+            51,
+            20,
+            19
+          ],
+          [
+            4,
+            60,
+            12
+          ],
+          [
+            0,
+            11,
+            45
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 92.73,
+            "recall": 56.67,
+            "f1": 70.34,
+            "support": 90
+          },
+          "TOD": {
+            "precision": 65.93,
+            "recall": 78.95,
+            "f1": 71.86,
+            "support": 76
+          },
+          "TRANSITION": {
+            "precision": 59.21,
+            "recall": 80.36,
+            "f1": 68.18,
+            "support": 56
+          }
+        }
+      },
+      {
+        "model": "TF-IDF + LogReg (No Context)",
+        "accuracy": 94.59,
+        "macro_f1": 93.58,
+        "weighted_f1": 94.41,
+        "latency_ms_per_turn": 0.016,
+        "confusion_matrix": [
+          [
+            90,
+            0,
+            0
+          ],
+          [
+            0,
+            76,
+            0
+          ],
+          [
+            2,
+            10,
+            44
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 97.83,
+            "recall": 100.0,
+            "f1": 98.9,
+            "support": 90
+          },
+          "TOD": {
+            "precision": 88.37,
+            "recall": 100.0,
+            "f1": 93.83,
+            "support": 76
+          },
+          "TRANSITION": {
+            "precision": 100.0,
+            "recall": 78.57,
+            "f1": 88.0,
+            "support": 56
+          }
+        }
+      },
+      {
+        "model": "Context-Aware LinearSVC",
+        "accuracy": 100.0,
+        "macro_f1": 100.0,
+        "weighted_f1": 100.0,
+        "latency_ms_per_turn": 0.818,
+        "confusion_matrix": [
+          [
+            90,
+            0,
+            0
+          ],
+          [
+            0,
+            76,
+            0
+          ],
+          [
+            0,
+            0,
+            56
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 90
+          },
+          "TOD": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 76
+          },
+          "TRANSITION": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 56
+          }
+        }
+      },
+      {
+        "model": "Context-Aware Neural MLP",
+        "accuracy": 100.0,
+        "macro_f1": 100.0,
+        "weighted_f1": 100.0,
+        "latency_ms_per_turn": 0.951,
+        "confusion_matrix": [
+          [
+            90,
+            0,
+            0
+          ],
+          [
+            0,
+            76,
+            0
+          ],
+          [
+            0,
+            0,
+            56
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 90
+          },
+          "TOD": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 76
+          },
+          "TRANSITION": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 56
+          }
+        }
+      },
+      {
+        "model": "Proposed Hybrid Context Router",
+        "accuracy": 100.0,
+        "macro_f1": 100.0,
+        "weighted_f1": 100.0,
+        "latency_ms_per_turn": 2.324,
+        "confusion_matrix": [
+          [
+            90,
+            0,
+            0
+          ],
+          [
+            0,
+            76,
+            0
+          ],
+          [
+            0,
+            0,
+            56
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 90
+          },
+          "TOD": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 76
+          },
+          "TRANSITION": {
+            "precision": 100.0,
+            "recall": 100.0,
+            "f1": 100.0,
+            "support": 56
+          }
+        }
+      }
+    ],
+    "test_turn_count": 222,
+    "labels": [
+      "ODD",
+      "TOD",
+      "TRANSITION"
+    ],
+    "best_confusion_matrix": [
+      [
+        90,
+        0,
+        0
+      ],
+      [
+        0,
+        76,
+        0
+      ],
+      [
+        0,
+        0,
+        56
+      ]
+    ],
+    "best_per_class": {
+      "ODD": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 90
+      },
+      "TOD": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 76
+      },
+      "TRANSITION": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 56
+      }
+    }
+  },
+  "dst_ablation": {
+    "Baseline DST (No ODD Context)": {
+      "evaluated_turns": 123,
+      "coreference_turns": 75,
+      "joint_goal_accuracy": 53.66,
+      "slot_accuracy": 81.07,
+      "slot_f1": 89.04,
+      "coreference_recovery_rate": 24.0
+    },
+    "Proposed Inter-Mode DST": {
+      "evaluated_turns": 123,
+      "coreference_turns": 75,
+      "joint_goal_accuracy": 90.24,
+      "slot_accuracy": 99.49,
+      "slot_f1": 98.23,
+      "coreference_recovery_rate": 97.33
+    }
+  },
+  "end_to_end": {
+    "e2e_task_turns": 123,
+    "e2e_task_success_baseline_pct": 53.66,
+    "e2e_task_success_proposed_pct": 90.24,
+    "hallucination_stress_turns": 82,
+    "unconstrained_hallucination_rate_pct": 17.07,
+    "guarded_hallucination_rate_pct": 2.44,
+    "bleu_1": 39.7,
+    "bleu_2": 29.7,
+    "dist_1": 0.0888,
+    "dist_2": 0.1573,
+    "avg_e2e_latency_ms": 3.757
+  }
+}

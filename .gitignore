@@ -1,0 +1,21 @@
+# Exclude essay reports, slides, and report-generation scripts
+docs/
+*.docx
+*.pptx
+*.pdf
+src/build_report_docx.py
+
+# Exclude large raw external repositories (reproducible via src/setup_external_data.py)
+data/external/
+
+# Python & IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.gradio/
+.DS_Store
+Thumbs.db

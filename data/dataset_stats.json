@@ -1,0 +1,42 @@
+{
+  "dataset_name": "SmartHome-FusedVN",
+  "total_sessions": 420,
+  "total_user_turns": 1519,
+  "total_dialogue_utterances": 3038,
+  "avg_turns_per_session": 3.62,
+  "splits": {
+    "train": 294,
+    "val": 64,
+    "test": 62
+  },
+  "fusion_type_distribution": {
+    "odd_append": 59,
+    "odd_prepend": 101,
+    "proactive_pivot": 84,
+    "pure_tod": 59,
+    "pure_odd": 50,
+    "interleaved": 67
+  },
+  "mode_distribution": {
+    "TOD": 494,
+    "TRANSITION": 378,
+    "ODD": 647
+  },
+  "intent_distribution": {
+    "turn_on": 265,
+    "chitchat_post_task": 59,
+    "chitchat_closing": 59,
+    "chitchat_comfort": 101,
+    "chitchat_followup": 101,
+    "set_value": 242,
+    "chitchat_implicit_need": 84,
+    "activate_scene": 76,
+    "query_status": 151,
+    "turn_off": 79,
+    "chitchat_gratitude": 38,
+    "chitchat_hard_negative": 130,
+    "chitchat_greeting": 67,
+    "chitchat_energy_advice": 67
+  },
+  "coreference_turns": 487
+}

@@ -1,0 +1,740 @@
+{
+  "fusedchat": {
+    "dataset_stats": {
+      "total_dialogues": 10438,
+      "prepended_dialogues": 4666,
+      "appended_dialogues": 5772,
+      "total_turns": 191588,
+      "splits": {
+        "train": 8438,
+        "val": 1000,
+        "test": 1000
+      },
+      "raw_type_distribution": {
+        "prepended": 27436,
+        "rewritten": 4867,
+        "original": 126171,
+        "appended": 33114
+      }
+    },
+    "evaluated_test_dialogues": 1000,
+    "evaluated_test_turns": 19298,
+    "models_3class": [
+      {
+        "model": "Rule-Based Heuristic",
+        "accuracy": 73.6,
+        "macro_f1": 65.56,
+        "weighted_f1": 74.83,
+        "latency_ms_per_turn": 0.007,
+        "confusion_matrix": [
+          [
+            4965,
+            379,
+            272
+          ],
+          [
+            4196,
+            8971,
+            0
+          ],
+          [
+            129,
+            118,
+            268
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 53.44,
+            "recall": 88.41,
+            "f1": 66.62,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 94.75,
+            "recall": 68.13,
+            "f1": 79.27,
+            "support": 13167
+          },
+          "TRANSITION": {
+            "precision": 49.63,
+            "recall": 52.04,
+            "f1": 50.81,
+            "support": 515
+          }
+        }
+      },
+      {
+        "model": "TF-IDF + LogReg (Turn-Only)",
+        "accuracy": 97.7,
+        "macro_f1": 91.91,
+        "weighted_f1": 97.64,
+        "latency_ms_per_turn": 0.0,
+        "confusion_matrix": [
+          [
+            5514,
+            101,
+            1
+          ],
+          [
+            162,
+            12981,
+            24
+          ],
+          [
+            26,
+            130,
+            359
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 96.7,
+            "recall": 98.18,
+            "f1": 97.44,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 98.25,
+            "recall": 98.59,
+            "f1": 98.42,
+            "support": 13167
+          },
+          "TRANSITION": {
+            "precision": 93.49,
+            "recall": 69.71,
+            "f1": 79.87,
+            "support": 515
+          }
+        }
+      },
+      {
+        "model": "Context-Aware LinearSVC",
+        "accuracy": 99.0,
+        "macro_f1": 97.71,
+        "weighted_f1": 99.0,
+        "latency_ms_per_turn": 0.15,
+        "confusion_matrix": [
+          [
+            5553,
+            59,
+            4
+          ],
+          [
+            85,
+            13061,
+            21
+          ],
+          [
+            19,
+            5,
+            491
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 98.16,
+            "recall": 98.88,
+            "f1": 98.52,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 99.51,
+            "recall": 99.19,
+            "f1": 99.35,
+            "support": 13167
+          },
+          "TRANSITION": {
+            "precision": 95.16,
+            "recall": 95.34,
+            "f1": 95.25,
+            "support": 515
+          }
+        }
+      },
+      {
+        "model": "Context-Aware Neural MLP",
+        "accuracy": 83.44,
+        "macro_f1": 69.98,
+        "weighted_f1": 82.6,
+        "latency_ms_per_turn": 0.309,
+        "confusion_matrix": [
+          [
+            3021,
+            2309,
+            286
+          ],
+          [
+            147,
+            12689,
+            331
+          ],
+          [
+            0,
+            123,
+            392
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 95.36,
+            "recall": 53.79,
+            "f1": 68.78,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 83.92,
+            "recall": 96.37,
+            "f1": 89.71,
+            "support": 13167
+          },
+          "TRANSITION": {
+            "precision": 38.85,
+            "recall": 76.12,
+            "f1": 51.44,
+            "support": 515
+          }
+        }
+      },
+      {
+        "model": "Proposed Hybrid Context Router",
+        "accuracy": 99.01,
+        "macro_f1": 97.9,
+        "weighted_f1": 99.01,
+        "latency_ms_per_turn": 0.15,
+        "confusion_matrix": [
+          [
+            5554,
+            60,
+            2
+          ],
+          [
+            88,
+            13059,
+            20
+          ],
+          [
+            18,
+            3,
+            494
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 98.13,
+            "recall": 98.9,
+            "f1": 98.51,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 99.52,
+            "recall": 99.18,
+            "f1": 99.35,
+            "support": 13167
+          },
+          "TRANSITION": {
+            "precision": 95.74,
+            "recall": 95.92,
+            "f1": 95.83,
+            "support": 515
+          }
+        }
+      }
+    ],
+    "models_2class": [
+      {
+        "model": "Rule-Based Heuristic",
+        "accuracy": 74.21,
+        "macro_f1": 72.81,
+        "weighted_f1": 75.39,
+        "latency_ms_per_turn": 0.007,
+        "confusion_matrix": [
+          [
+            4965,
+            651
+          ],
+          [
+            4325,
+            9357
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 53.44,
+            "recall": 88.41,
+            "f1": 66.62,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 93.5,
+            "recall": 68.39,
+            "f1": 79.0,
+            "support": 13682
+          }
+        }
+      },
+      {
+        "model": "TF-IDF + LogReg (Turn-Only)",
+        "accuracy": 98.5,
+        "macro_f1": 98.19,
+        "weighted_f1": 98.5,
+        "latency_ms_per_turn": 0.0,
+        "confusion_matrix": [
+          [
+            5514,
+            102
+          ],
+          [
+            188,
+            13494
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 96.7,
+            "recall": 98.18,
+            "f1": 97.44,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 99.25,
+            "recall": 98.63,
+            "f1": 98.94,
+            "support": 13682
+          }
+        }
+      },
+      {
+        "model": "Context-Aware LinearSVC",
+        "accuracy": 99.13,
+        "macro_f1": 98.95,
+        "weighted_f1": 99.14,
+        "latency_ms_per_turn": 0.15,
+        "confusion_matrix": [
+          [
+            5553,
+            63
+          ],
+          [
+            104,
+            13578
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 98.16,
+            "recall": 98.88,
+            "f1": 98.52,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 99.54,
+            "recall": 99.24,
+            "f1": 99.39,
+            "support": 13682
+          }
+        }
+      },
+      {
+        "model": "Context-Aware Neural MLP",
+        "accuracy": 85.79,
+        "macro_f1": 79.79,
+        "weighted_f1": 84.39,
+        "latency_ms_per_turn": 0.309,
+        "confusion_matrix": [
+          [
+            3021,
+            2595
+          ],
+          [
+            147,
+            13535
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 95.36,
+            "recall": 53.79,
+            "f1": 68.78,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 83.91,
+            "recall": 98.93,
+            "f1": 90.8,
+            "support": 13682
+          }
+        }
+      },
+      {
+        "model": "Proposed Hybrid Context Router",
+        "accuracy": 99.13,
+        "macro_f1": 98.95,
+        "weighted_f1": 99.13,
+        "latency_ms_per_turn": 0.15,
+        "confusion_matrix": [
+          [
+            5554,
+            62
+          ],
+          [
+            106,
+            13576
+          ]
+        ],
+        "per_class": {
+          "ODD": {
+            "precision": 98.13,
+            "recall": 98.9,
+            "f1": 98.51,
+            "support": 5616
+          },
+          "TOD": {
+            "precision": 99.55,
+            "recall": 99.23,
+            "f1": 99.39,
+            "support": 13682
+          }
+        }
+      }
+    ],
+    "distilbert_diagnostic_turns": 1192,
+    "distilbert_3class": {
+      "model": "DistilBERT Cross-Encoder (150-dlg subset)",
+      "accuracy": 96.64,
+      "macro_f1": 88.76,
+      "weighted_f1": 96.47,
+      "latency_ms_per_turn": 23.511,
+      "confusion_matrix": [
+        [
+          275,
+          1,
+          2
+        ],
+        [
+          13,
+          841,
+          0
+        ],
+        [
+          20,
+          4,
+          36
+        ]
+      ],
+      "per_class": {
+        "ODD": {
+          "precision": 89.29,
+          "recall": 98.92,
+          "f1": 93.86,
+          "support": 278
+        },
+        "TOD": {
+          "precision": 99.41,
+          "recall": 98.48,
+          "f1": 98.94,
+          "support": 854
+        },
+        "TRANSITION": {
+          "precision": 94.74,
+          "recall": 60.0,
+          "f1": 73.47,
+          "support": 60
+        }
+      }
+    },
+    "distilbert_2class": {
+      "model": "DistilBERT Cross-Encoder (150-dlg subset)",
+      "accuracy": 96.98,
+      "macro_f1": 95.93,
+      "weighted_f1": 97.03,
+      "latency_ms_per_turn": 23.511,
+      "confusion_matrix": [
+        [
+          275,
+          3
+        ],
+        [
+          33,
+          881
+        ]
+      ],
+      "per_class": {
+        "ODD": {
+          "precision": 89.29,
+          "recall": 98.92,
+          "f1": 93.86,
+          "support": 278
+        },
+        "TOD": {
+          "precision": 99.66,
+          "recall": 96.39,
+          "f1": 98.0,
+          "support": 914
+        }
+      }
+    }
+  },
+  "salesbot": {
+    "dataset_stats": {
+      "total_dialogues": 10277,
+      "source_distribution": {
+        "Merge_SGD": 5860,
+        "TOD_Simulators": 4417
+      },
+      "splits": {
+        "train": 8221,
+        "val": 1027,
+        "test": 1029
+      },
+      "intent_distribution": {
+        "FindAttractions": 3398,
+        "FindMovies": 4848,
+        "LookupMusic": 1219,
+        "PlaySong": 706,
+        "LookupSong": 29,
+        "GetTimesForMovie": 77
+      },
+      "total_utterances": 177707
+    },
+    "evaluated_test_dialogues": 1029,
+    "evaluated_test_turns": 18238,
+    "phase_classification": [
+      {
+        "model": "TF-IDF + LogReg (Turn-Only)",
+        "accuracy": 96.89,
+        "macro_f1": 88.12,
+        "weighted_f1": 96.56,
+        "latency_ms_per_turn": 0.001,
+        "confusion_matrix": [
+          [
+            4676,
+            14,
+            9
+          ],
+          [
+            153,
+            563,
+            313
+          ],
+          [
+            31,
+            47,
+            12432
+          ]
+        ],
+        "per_class": {
+          "ODD_CHITCHAT": {
+            "precision": 96.21,
+            "recall": 99.51,
+            "f1": 97.83,
+            "support": 4699
+          },
+          "TRANSITION_BRIDGE": {
+            "precision": 90.22,
+            "recall": 54.71,
+            "f1": 68.12,
+            "support": 1029
+          },
+          "TOD_EXECUTION": {
+            "precision": 97.48,
+            "recall": 99.38,
+            "f1": 98.42,
+            "support": 12510
+          }
+        }
+      },
+      {
+        "model": "Context-Aware LinearSVC",
+        "accuracy": 99.66,
+        "macro_f1": 98.84,
+        "weighted_f1": 99.66,
+        "latency_ms_per_turn": 0.001,
+        "confusion_matrix": [
+          [
+            4688,
+            11,
+            0
+          ],
+          [
+            35,
+            989,
+            5
+          ],
+          [
+            3,
+            8,
+            12499
+          ]
+        ],
+        "per_class": {
+          "ODD_CHITCHAT": {
+            "precision": 99.2,
+            "recall": 99.77,
+            "f1": 99.48,
+            "support": 4699
+          },
+          "TRANSITION_BRIDGE": {
+            "precision": 98.12,
+            "recall": 96.11,
+            "f1": 97.1,
+            "support": 1029
+          },
+          "TOD_EXECUTION": {
+            "precision": 99.96,
+            "recall": 99.91,
+            "f1": 99.94,
+            "support": 12510
+          }
+        }
+      },
+      {
+        "model": "Context-Aware Neural MLP",
+        "accuracy": 99.17,
+        "macro_f1": 97.22,
+        "weighted_f1": 99.17,
+        "latency_ms_per_turn": 0.002,
+        "confusion_matrix": [
+          [
+            4675,
+            23,
+            1
+          ],
+          [
+            60,
+            942,
+            27
+          ],
+          [
+            6,
+            34,
+            12470
+          ]
+        ],
+        "per_class": {
+          "ODD_CHITCHAT": {
+            "precision": 98.61,
+            "recall": 99.49,
+            "f1": 99.05,
+            "support": 4699
+          },
+          "TRANSITION_BRIDGE": {
+            "precision": 94.29,
+            "recall": 91.55,
+            "f1": 92.9,
+            "support": 1029
+          },
+          "TOD_EXECUTION": {
+            "precision": 99.78,
+            "recall": 99.68,
+            "f1": 99.73,
+            "support": 12510
+          }
+        }
+      }
+    ],
+    "implicit_intent_prediction": {
+      "model": "Pre-Pivot ODD -> Implicit Intent (LinearSVC)",
+      "accuracy": 96.6,
+      "macro_f1": 96.9,
+      "weighted_f1": 96.59,
+      "latency_ms_per_turn": 0.25,
+      "confusion_matrix": [
+        [
+          470,
+          9,
+          4,
+          1,
+          0,
+          0
+        ],
+        [
+          5,
+          327,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          2,
+          111,
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          75,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "per_class": {
+        "FindMovies": {
+          "precision": 97.51,
+          "recall": 97.11,
+          "f1": 97.31,
+          "support": 484
+        },
+        "FindAttractions": {
+          "precision": 96.46,
+          "recall": 98.49,
+          "f1": 97.47,
+          "support": 332
+        },
+        "LookupMusic": {
+          "precision": 94.87,
+          "recall": 90.98,
+          "f1": 92.89,
+          "support": 122
+        },
+        "PlaySong": {
+          "precision": 93.75,
+          "recall": 93.75,
+          "f1": 93.75,
+          "support": 80
+        },
+        "GetTimesForMovie": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0,
+          "support": 4
+        },
+        "LookupSong": {
+          "precision": 100.0,
+          "recall": 100.0,
+          "f1": 100.0,
+          "support": 7
+        }
+      }
+    },
+    "transition_bridge_ranking": {
+      "evaluated_dialogues": 1029,
+      "candidates_per_query": 10,
+      "random_baseline_r1_pct": 10.0,
+      "recall_at_1_pct": 40.91,
+      "recall_at_3_pct": 63.36,
+      "mrr": 0.5677
+    }
+  }
+}
